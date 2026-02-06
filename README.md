@@ -158,4 +158,4 @@ src/
 
 ## License
 
-MIT License - free to use, modify, and distribute. See [LICENSE](LICENSE) for details.
+ License - free to use, modify, and distribute.
