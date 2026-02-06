@@ -12,7 +12,7 @@ function createWindow(): void {
     height: 670,
     show: false,
     autoHideMenuBar: true,
-    ...(process.platform === 'linux' ? { icon } : {}),
+    icon: icon,  // Set icon for all platforms (Windows, macOS, Linux)
 
 
     //dev:custom styling
