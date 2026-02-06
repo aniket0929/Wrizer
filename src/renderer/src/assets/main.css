@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* Theme CSS Variables */
+:root {
+  --bg-primary: #18181b;
+  --bg-secondary: #27272a;
+  --bg-hover: #3f3f46;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --scrollbar-thumb: #555;
+}
+
+.theme-light {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f4f4f5;
+  --bg-hover: #e4e4e7;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --scrollbar-thumb: #a1a1aa;
+}
+
+@layer base {
+  #root {
+    @apply h-full;
+  }
+
+  html,
+  body {
+    @apply h-full;
+    @apply select-none;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    @apply font-mono antialiased;
+    @apply overflow-hidden;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+/* Light theme overrides for specific components */
+.theme-light .prose {
+  --tw-prose-body: #18181b;
+  --tw-prose-headings: #18181b;
+  --tw-prose-links: #2563eb;
+  --tw-prose-code: #dc2626;
+  --tw-prose-quotes: #52525b;
+}
+
+/* to make header component draggable */
+header {
+  -webkit-app-region: drag;
+}
+
+button {
+  -webkit-app-region: no-drag;
+}
+
+/* for the scroll bar */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--scrollbar-thumb);
+  @apply rounded-md;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}

@@ -1,0 +1,14 @@
+//for me:changed for consistent formatting accross the code 
+
+{
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always",
+    "source.organizeImports": "always"
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.wordWrap": "on",
+  "markdownlint.config": {
+    "MD041": false
+  }
+}
